@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="IslandZero.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="IslandZero.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>
